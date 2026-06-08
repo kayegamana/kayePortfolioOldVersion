@@ -1,0 +1,14 @@
+# ===========================================================
+# Local config — DO NOT COMMIT. Holds the real Web3Forms access
+# keys. config.example.js (committed) shows the shape; copy it to
+# config.local.js and paste your real keys there.
+# ===========================================================
+config.local.js
+
+# System / editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
+node_modules/
